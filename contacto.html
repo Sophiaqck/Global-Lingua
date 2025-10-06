@@ -31,24 +31,30 @@
             <form action="" method="post">
                 <label for="nombre">Nombre Completo:</label><br>
                 <input type="text" name="nombre" required><br><br>
+
                 <label for="email">Correo electrónico:</label><br>
                 <input type="email" name="email" required><br><br>
+
                 <label for="telefono">Telefono (opcional):</label><br>
                 <input type="tel" name="telefono"><br><br>
+
                 <label for="edad">Edad:</label><br>
                 <input type="number" name="edad" min="8" max="90"><br><br>
-                <label for="idioma">Idioma de intéres:</label>
+
+                <label for="idioma">Idioma de intéres:</label><br>
                 <select name="idioma" id="idioma"><br>
                     <option value="ingles">Inglés</option>
                     <option value="frances">Francés</option>
                     <option value="aleman">Alemán</option>
                 </select> <br><br>
-                <label for="nivel">Nivel actual:</label>
+
+                <label for="nivel">Nivel actual:</label><br>
                 <select id="nivel" name="nivel">
                     <option value="principiante">Principiante</option>
                     <option value="intermedio">Intermedio</option>
                     <option value="avanzado">Avanzado</option>
                 </select><br><br>
+
                 <label for="mensaje">Comentarios adicionales:</label><br>
                 <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu mensaje..."></textarea><br><br>
                 <button type="submit">Enviar</button>
