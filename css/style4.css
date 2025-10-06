@@ -1,0 +1,117 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+body{
+    background-color: rgb(250, 238, 238);
+}
+main{
+    display: flex;
+    flex-direction: column;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+}
+header nav ul{
+    display: flex;
+    padding-top: 20px;
+    margin: 0;
+}
+header ul li{
+    list-style: none;
+}
+header ul li a{
+    text-decoration: none;
+    color: white;
+    margin-left: 20px;
+    font-size: 1em;
+    font-weight: 600;
+}
+header #contacto{
+    background-color: #dc97a5;
+    border-radius: 30px;
+    color: #b83556;
+    text-decoration: none;
+    margin: 20px 30px 20px 0;
+    padding: 4px 20px 4px 20px;
+    font-weight: 600;
+    
+}
+header #contacto:hover{
+    color: white;
+}
+header ul li a:hover{
+    color: #dc97a5;
+}
+header, #bienvenida{
+    background-color: #55768C;
+}
+header img{
+    max-height: 30px;
+    margin: 20px 0 0 20px;
+    
+}
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main #contactoInfo{
+    text-align: center;
+    color: #b83556;
+    background-color: #dc97a5;
+    padding: 45px;
+    line-height: 3.5em;
+    align-items: center;
+    width: 100%;
+}
+main #contactoInfo h2{
+    font-size: 2em;
+}
+main #contactoInfo p{
+    color: #333;
+    font-size: 1.2em;
+}
+#contactoInfo span{
+    color: #55768C;
+    font-style: italic;
+    font-weight: 600;
+}
+#registro{
+    max-width: 650px;
+    background-color: white;
+    padding: 50px;
+    margin: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+#registro h3{
+    color: #55768C;
+    margin-bottom: 15px;
+    text-align: center;
+}
+#registro form{
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    line-height: 0.75em;
+}
+#registro input, textarea, select, button{
+    width: 95%;
+}
+
+footer{
+    background-color: #333;
+    text-align: center;
+    color: white;
+    padding: 15px;
+}
+.fab{
+    color: white;
+    padding-left: 8px;
+    font-size: 1.6em;
+}

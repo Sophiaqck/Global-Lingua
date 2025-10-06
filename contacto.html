@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="css/style4.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Lingua</title>
+</head>
+<body>
+    <header>
+        <img src="images/Global Lingua (1).png" alt="logo">
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="cursos.html">Cursos</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+            </ul>
+        </nav>
+        <a id="contacto" href="contacto.html">Contacto</a>
+    </header>
+    <main>
+        <section id="contactoInfo">
+            <h2>Contacto</h2>
+            <p>Puedes contactarnos por correo electrónico como <span>contacto@globallingua.com</span></p>
+        </section>
+        <div></div>
+        <section id="registro">
+            <h3>Regístrate y da el primer paso hacia tu futuro internacional</h3>
+            <form action="" method="post">
+                <label for="nombre">Nombre Completo:</label><br>
+                <input type="text" name="nombre" required><br><br>
+                <label for="email">Correo electrónico:</label><br>
+                <input type="email" name="email" required><br><br>
+                <label for="telefono">Telefono (opcional):</label><br>
+                <input type="tel" name="telefono"><br><br>
+                <label for="edad">Edad:</label><br>
+                <input type="number" name="edad" min="8" max="90"><br><br>
+                <label for="idioma">Idioma de intéres:</label>
+                <select name="idioma" id="idioma"><br>
+                    <option value="ingles">Inglés</option>
+                    <option value="frances">Francés</option>
+                    <option value="aleman">Alemán</option>
+                </select> <br><br>
+                <label for="nivel">Nivel actual:</label>
+                <select id="nivel" name="nivel">
+                    <option value="principiante">Principiante</option>
+                    <option value="intermedio">Intermedio</option>
+                    <option value="avanzado">Avanzado</option>
+                </select><br><br>
+                <label for="mensaje">Comentarios adicionales:</label><br>
+                <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu mensaje..."></textarea><br><br>
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+        </div>
+    </main>
+<footer>
+        <p>&copy; 2025 Global Lingua | Contacto G.Lingua@gmail.com</p>
+                <nav>
+                    <a href="https://www.facebook.com" target="_blank">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                    <a href="https://www.instagram.com/" target="_blank">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+    </footer>
+</body>
+</html>

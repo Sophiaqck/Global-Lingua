@@ -1,0 +1,108 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+body{
+    background-color: rgb(250, 238, 238);
+}
+main{
+    display: flex;
+    flex-direction: column;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+}
+header nav ul{
+    display: flex;
+    padding-top: 20px;
+    margin: 0;
+}
+header ul li{
+    list-style: none;
+}
+header ul li a{
+    text-decoration: none;
+    color: white;
+    margin-left: 20px;
+    font-size: 1em;
+    font-weight: 600;
+}
+header #contacto{
+    background-color: #dc97a5;
+    border-radius: 30px;
+    color: #b83556;
+    text-decoration: none;
+    margin: 20px 30px 20px 0;
+    padding: 4px 20px 4px 20px;
+    font-weight: 600;
+    
+}
+header #contacto:hover{
+    color: white;
+}
+header ul li a:hover{
+    color: #dc97a5;
+}
+header, #bienvenida{
+    background-color: #55768C;
+}
+header img{
+    max-height: 30px;
+    margin: 20px 0 0 20px;
+    
+}
+#Cursos{
+    color: #f1f1f1;
+    background-image: url(../images/Cursos.png);
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    text-align: center;
+}
+#Cursos h1{
+    padding-top: 100px;
+    font-size: 2.5em;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+#introduccion{
+    margin: 20px;
+    text-align: center;
+}
+#cursosOfrecidos img{
+    display: block;
+    margin: 0 auto;
+    width: 200px;
+}
+#cursosOfrecidos{
+    text-align: center;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+h3{
+    color: #55768C;
+    margin-top: 10px;
+}
+section{
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+footer{
+    background-color: #333;
+    text-align: center;
+    color: white;
+    padding: 15px;
+}
+.fab{
+    color: white;
+    padding-left: 8px;
+    font-size: 1.6em;
+}

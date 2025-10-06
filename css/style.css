@@ -1,0 +1,143 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+body{
+    background-color: white;
+}
+main{
+    display: flex;
+    flex-direction: column;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+}
+header nav ul{
+    display: flex;
+    padding-top: 20px;
+    margin: 0;
+}
+header ul li{
+    list-style: none;
+}
+header ul li a{
+    text-decoration: none;
+    color: white;
+    margin-left: 20px;
+    font-size: 1em;
+    font-weight: 600;
+}
+header #contacto{
+    background-color: #dc97a5;
+    border-radius: 30px;
+    color: #b83556;
+    text-decoration: none;
+    margin-top: 20px;
+    margin-right: 30px;
+    padding: 4px 20px 4px 20px;
+    font-weight: 600;
+    
+}
+header #contacto:hover{
+    color: white;
+}
+header ul li a:hover{
+    color: #dc97a5;
+}
+header, #bienvenida{
+    background-color: #55768C;
+}
+header img{
+    max-height: 30px;
+    margin: 20px 0 0 20px;
+    
+}
+article{
+    color: white;
+    padding: 0 45px 0 45px;
+    display: flex;
+    justify-content: space-between;
+    justify-items: center;
+    line-height: 1.8em;
+
+}
+#bienvenida #inicio h1{
+    margin-top: 20px;
+    color: white;
+    font-size: 4em;
+    line-height: 1.5em;
+    text-transform: uppercase;
+}
+
+#bienvenida #fondo img{
+    display: block; /*Para evitar espacio entre la imagen y el section, y eliminar el espacio entre ellos*/
+    max-width: 360px;
+}
+#bienvenida #inicio h1 span{
+    color: #dc97a5;
+    font-size: 1.5em;
+    font-style: italic;
+}
+
+#bienvenida #inicio a{
+    background-color: white;
+    border-radius: 30px;
+    color: #b83556;
+    text-transform: uppercase;
+    padding: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    display: inline-block;
+    text-decoration: none;
+    font-weight: 600;
+}
+#bienvenida #inicio p{
+    max-width: 650px;
+}
+
+#beneficios{
+    background-color: #faded2;
+    color: #333;
+    padding: 50px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    padding: 20px;
+    
+}
+#beneficios div{
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+#beneficios div img{
+    width: 60px;
+}
+#parrafo{
+    color: #333;
+    padding: 50px;
+    margin: 30px;
+}
+#parrafo #imgContenedor img{
+    max-width: 400px;
+}
+#contenedor {
+    max-width: 600px;
+    padding-left: 30px;
+}
+footer{
+    background-color: #333;
+    text-align: center;
+    color: white;
+    padding: 15px;
+}
+.fab{
+    color: white;
+    padding-left: 8px;
+    font-size: 1.6em;
+}
